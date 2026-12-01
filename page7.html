@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LENGOS - Menu</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#F0F2F5}
+.header{background:white;display:flex;justify-content:space-between;align-items:center;padding:15px}
+.header b{font-size:22px}
+.profile{background:white;margin:10px 15px;padding:15px;border-radius:15px;display:flex;align-items:center;gap:12px}
+.avatar{width:60px;height:60px;border-radius:50%;background:#0A5CFF;color:white;display:flex;align-items:center;justify-content:center;font-size:28px}
+.profile b{font-size:17px}
+.profile p{margin:3px 0;color:#888;font-size:13px}
+.box{background:white;margin:10px 15px;padding:15px;border-radius:15px}
+.row2{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #f0f0f0;font-weight:bold}
+.row2:last-child{border:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.item{background:#F0F2F5;padding:15px;border-radius:12px;text-align:center;font-weight:bold;font-size:14px}
+.item span{font-size:24px;display:block;margin-bottom:5px}
+details{border-bottom:1px solid #f0f0f0;padding:12px 0}
+details:last-child{border:none}
+summary{font-weight:bold;list-style:none;display:flex;justify-content:space-between;cursor:pointer}
+.sub{padding:12px 0 5px 10px}
+.sub-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #f9f9f9;font-size:14px}
+.sub-row:last-child{border:none}
+select{padding:5px;border-radius:8px;border:1px solid #ddd}
+.toggle{width:45px;height:24px;background:#0A5CFF;border-radius:20px;position:relative}
+.toggle:after{content:'';position:absolute;right:3px;top:3px;width:18px;height:18px;background:white;border-radius:50%}
+.toggle.off{background:#ccc}
+.toggle.off:after{left:3px;right:auto}
+.nav{position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:12px;border-top:1px solid #ddd;font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<div class="header"><b>Menu</b><span>🔍 &nbsp; ⚙️</span></div>
+
+<div class="profile">
+<div class="avatar">👤</div>
+<div><b>Votre profil</b><p>Voir votre profil</p></div>
+<span style="margin-left:auto">⌄</span>
+</div>
+
+<div class="box">
+<div class="row2"><span>🔄 &nbsp; Changer de compte</span><span>›</span></div>
+<div class="row2"><span>❤️ &nbsp; Inviter des amis</span><span>›</span></div>
+</div>
+
+<div class="box">
+<div class="grid">
+<div class="item"><span>📊</span>Tableau de bord</div>
+<div class="item"><span>💬</span>Messages</div>
+<div class="item"><span>👥</span>Groupes</div>
+<div class="item"><span>👤</span>Ami(e)s</div>
+<div class="item"><span>🎬</span>Reels</div>
+<div class="item"><span>🛒</span>Marketplace</div>
+<div class="item"><span>📄</span>Pages</div>
+<div class="item"><span>🔖</span>Enregistrements</div>
+</div>
+<div style="text-align:center;padding:10px;font-weight:bold">📷 &nbsp; Instagram Lite</div>
+</div>
+
+<div class="box">
+<details open>
+<summary>⚙️ &nbsp; Paramètres et confidentialité <span>⌄</span></summary>
+<div class="sub">
+<div class="sub-row"><span>👤 Nom du profil</span><span style="color:#888">Votre nom ›</span></div>
+<div class="sub-row"><span>🔒 Mot de passe</span><span style="color:#888">Modifier ›</span></div>
+<div class="sub-row"><span>👁️ Profil privé</span><div class="toggle"></div></div>
+<div class="sub-row"><span>📷 Qui peut voir vos publications ?</span><select><option>Tout le monde</option><option>Mes amis</option><option>Moi seulement</option></select></div>
+<div class="sub-row"><span>💬 Qui peut vous envoyer des messages ?</span><select><option>Tout le monde</option><option>Mes amis</option><option>Personne</option></select></div>
+<div class="sub-row"><span>👥 Qui peut vous ajouter dans un groupe ?</span><select><option>Tout le monde</option><option>Mes amis</option></select></div>
+<div class="sub-row"><span>🔔 Notifications</span><div class="toggle"></div></div>
+<div class="sub-row"><span>🌙 Mode sombre</span><div class="toggle off"></div></div>
+<div class="sub-row"><span>🌍 Langue</span><select><option>Français</option><option>English</option><option>Lingala</option><option>Swahili</option></select></div>
+<div class="sub-row"><span>📍 Localisation</span><div class="toggle off"></div></div>
+<div class="sub-row"><span>🚫 Comptes bloqués</span><span style="color:#888">Voir ›</span></div>
+</div>
+</details>
+
+<details>
+<summary>👥 &nbsp; Groupes <span>⌄</span></summary>
+<div class="sub">
+<div class="sub-row"><span>➕ Créer un groupe</span><span>›</span></div>
+<div class="sub-row"><span>🔍 Découvrir des groupes</span><span>›</span></div>
+<div class="sub-row"><span>👥 Mes groupes</span><span style="color:#888">0 groupe</span></div>
+</div>
+</details>
+
+<details>
+<summary>❓ &nbsp; Aide et assistance <span>⌄</span></summary>
+<div class="sub">
+<div class="sub-row"><span>📞 Centre d'aide</span><span>›</span></div>
+<div class="sub-row"><span>⚠️ Signaler un problème</span><span>›</span></div>
+<div class="sub-row"><span>📄 Conditions d'utilisation</span><span>›</span></div>
+</div>
+</details>
+
+<details>
+<summary>➕ &nbsp; Ajouter un compte <span>⌄</span></summary>
+<div class="sub">
+<div class="sub-row"><span>➕ Ajouter un compte existant</span><span>›</span></div>
+<div class="sub-row"><span>🆕 Créer un nouveau compte</span><span>›</span></div>
+</div>
+</details>
+
+<details>
+<summary><span style="color:red">🚪 &nbsp; Déconnexion</span><span>⌄</span></summary>
+<div class="sub">
+<div class="sub-row"><span>Êtes-vous sûr de vouloir quitter ?</span><button style="background:red;color:white;border:none;padding:8px 15px;border-radius:20px;font-weight:bold">Se déconnecter</button></div>
+</div>
+</details>
+</div>
+
+<div style="height:70px"></div>
+<div class="nav"><span>🏠<br>Accueil</span><span>🔍<br>Découvrir</span><span>➕</span><span>💬<br>Messages</span><span>👤<br>Profil</span></div>
+</body>
+</html>
