@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LENGOS - Découvrir</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#F0F2F5}
+.header{background:white;display:flex;justify-content:space-between;align-items:center;padding:15px}
+.header b{font-size:22px}
+.search{background:white;margin:10px 15px;padding:12px 15px;border-radius:25px;color:#888}
+h3{display:flex;justify-content:space-between;padding:0 15px;font-size:15px}
+h3 span{color:#0A5CFF}
+.persons{display:flex;gap:10px;overflow-x:auto;padding:0 15px}
+.card{background:white;border-radius:15px;padding:10px;text-align:center;min-width:120px}
+.card img{width:80px;height:80px;border-radius:50%;object-fit:cover}
+.card b{font-size:13px}
+.card p{font-size:12px;color:#888;margin:3px}
+.btn{background:#0A5CFF;color:white;border:none;padding:7px 20px;border-radius:20px;font-weight:bold;width:100%}
+.groups{display:flex;gap:10px;overflow-x:auto;padding:0 15px 20px}
+.gcard{background:white;border-radius:15px;overflow:hidden;min-width:140px;text-align:center;padding-bottom:10px}
+.gcard img{width:100%;height:80px;object-fit:cover}
+.gcard b{font-size:13px}
+.gcard p{font-size:11px;color:#888;margin:3px}
+.join{background:#0A5CFF;color:white;border:none;padding:6px 15px;border-radius:20px;font-weight:bold}
+.nav{position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:12px;border-top:1px solid #ddd;font-size:12px;text-align:center}
+.nav b{color:#0A5CFF}
+</style>
+</head>
+<body>
+<div class="header"><b>Découvrir</b><span>🔍</span></div>
+<div class="search">🔍 Rechercher des personnes, pages...</div>
+
+<h3>Personnes que vous pourriez connaître <span>Voir tout</span></h3>
+<div class="persons">
+<div class="card"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><br><b>Junior Kabasele</b><p>12 amis</p><button class="btn">+ Ajouter</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><br><b>Deborah Ngele</b><p>20 amis</p><button class="btn">+ Ajouter</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200"><br><b>Michel Beya</b><p>8 amis</p><button class="btn">+ Ajouter</button></div>
+</div>
+
+<h3>Groupes populaires <span>Voir tout ></span></h3>
+<div class="groups">
+<div class="gcard"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=300"><br><b>Jeunes Inspirés</b><p>245 k membres</p><button class="join">Rejoindre</button></div>
+<div class="gcard"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=300"><br><b>Amis pour la vie</b><p>160 k membres</p><button class="join">Rejoindre</button></div>
+<div class="gcard"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=300"><br><b>LENGOS Community</b><p>320 k membres</p><button class="join">Rejoindre</button></div>
+</div>
+
+<div style="height:70px"></div>
+<div class="nav"><span>🏠<br>Accueil</span><span><b>🔍<br>Découvrir</b></span><span>🎬<br>Vidéos</span><span>💬<br>Messages</span><span>👤<br>Profil</span></div>
+</body>
+</html>
