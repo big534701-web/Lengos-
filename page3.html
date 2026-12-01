@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LENGOS - Fil d'actualité</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#F0F2F5}
+.header{background:#0A5CFF;color:white;display:flex;justify-content:space-between;align-items:center;padding:12px 15px}
+.header b{font-size:22px}
+.header span{font-size:20px}
+.search{background:white;margin:10px 15px;padding:10px 15px;border-radius:25px;color:#888}
+.stories{display:flex;gap:10px;overflow-x:auto;padding:5px 15px}
+.story{text-align:center;font-size:12px}
+.circle{width:60px;height:60px;border-radius:50%;background:#0A5CFF;color:white;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:bold;border:3px solid #FFD700}
+.post{background:white;margin:10px 15px;padding:12px;border-radius:15px}
+.post .user{display:flex;gap:10px;align-items:center}
+.avatar{width:40px;height:40px;border-radius:50%;background:#0A5CFF;color:white;display:flex;align-items:center;justify-content:center;font-weight:bold}
+.post img{width:100%;border-radius:10px;margin-top:10px}
+.actions{display:flex;justify-content:space-around;margin-top:10px;color:#555;font-weight:bold}
+.nav{position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:12px;border-top:1px solid #ddd;font-size:20px}
+</style>
+</head>
+<body>
+<div class="header"><b>LENGOS</b><span>🔍 🔔</span></div>
+<div class="search">🔍 Rechercher...</div>
+<div class="stories">
+<div class="story"><div class="circle">+</div>Ma Story</div>
+<div class="story"><div class="circle">M</div>Marie</div>
+<div class="story"><div class="circle">J</div>Jean</div>
+<div class="story"><div class="circle">A</div>Alice</div>
+<div class="story"><div class="circle">K</div>Kabongo</div>
+</div>
+<div class="post">
+<div class="user"><div class="avatar">M</div><div><b>Marie Kabongo</b><br><small>Il y a 2h • Kolwezi</small></div></div>
+<p>Belle journée à Kolwezi ! ☀️ Qui est là ?</p>
+<img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500">
+<div class="actions"><span>❤️ J'aime</span><span>💬 Commenter</span><span>↗️ Partager</span></div>
+</div>
+<div class="post">
+<div class="user"><div class="avatar">J</div><div><b>Jean Mukendi</b><br><small>Il y a 5h</small></div></div>
+<p>Nouveau projet LENGOS, on avance ! 🔥</p>
+<div class="actions"><span>❤️ J'aime</span><span>💬 Commenter</span><span>↗️ Partager</span></div>
+</div>
+<div style="height:70px"></div>
+<div class="nav"><span>🏠</span><span>🔍</span><span>➕</span><span>💬</span><span>👤</span></div>
+</body>
+</html>
